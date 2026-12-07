@@ -1,0 +1,21 @@
+{
+  "name": "paws-and-parcels",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A cozy 2D pixel-art postal adventure about a cat who delivers postcards.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "preview:lan": "vite preview --host",
+    "assets:placeholders": "node tools/generate-placeholders.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

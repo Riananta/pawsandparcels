@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Paws &amp; Parcels</title>
+    <meta name="description" content="A cozy pixel-art postal adventure about Jumbo, the post-office cat." />
+
+    <!-- Installable app (PWA) -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#241c18" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Paws &amp; Parcels" />
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="game-root"></div>
+
+    <!-- Shown on phones held upright: the game is landscape-only. -->
+    <div id="rotate-hint" aria-live="polite">
+      <svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true">
+        <rect x="20" y="8" width="24" height="40" rx="4" fill="none" stroke="#f6e9cf" stroke-width="3" />
+        <path d="M12 40 a20 20 0 0 0 20 16" fill="none" stroke="#e0607e" stroke-width="3" />
+        <path d="M30 52 l4 4 -5 3" fill="none" stroke="#e0607e" stroke-width="3" />
+      </svg>
+      <p>Putar perangkatmu ke posisi mendatar<br /><span>untuk bermain</span></p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

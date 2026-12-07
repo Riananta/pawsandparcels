@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Original reference sheets: large and private, not needed by the game
+/assets/
+.claude/settings.local.json
