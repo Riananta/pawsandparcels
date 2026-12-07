@@ -2,6 +2,8 @@
 
 A cozy 2D pixel-art postal adventure. You play **Jumbo**, a fluffy tabby who lives and works in the village post office: receive postcards, stamp them with a paw, deliver them around the village, and spend your gold making the post office (and yourself) a little more lovely.
 
+**Play it:** https://riananta.github.io/pawsandparcels/
+
 Built with **Phaser 3** + **Vite**, plain JavaScript (ES modules). All in-game text is in **Bahasa Indonesia**.
 
 ## Running
@@ -81,13 +83,10 @@ More docs: [DEVELOPMENT.md](DEVELOPMENT.md) (architecture), [GAME_DESIGN.md](GAM
 
 The repository includes `.github/workflows/deploy.yml`: every push to `main` builds the game and publishes `dist/` to GitHub Pages.
 
-1. Create an empty repository on GitHub (for example `paws-and-parcels`). It must be **public** for free GitHub Pages.
-2. Push this project to it:
-   ```powershell
-   git remote add origin https://github.com/<your-username>/paws-and-parcels.git
-   git push -u origin main
-   ```
-3. On GitHub, open **Settings > Pages** and set **Source** to **GitHub Actions** (one time).
-4. Re-run the workflow under **Actions** if the first run happened before step 3. The game is then live at `https://<your-username>.github.io/paws-and-parcels/`.
+Repository: https://github.com/Riananta/pawsandparcels (must stay **public** for free GitHub Pages).
+
+1. One-time setup on GitHub: **Settings > Pages > Build and deployment > Source: GitHub Actions**.
+2. Push to `main` (`git push`). The workflow builds and deploys; if the first run happened before step 1, re-run it under **Actions**.
+3. The game is live at https://riananta.github.io/pawsandparcels/.
 
 Because Pages serves over https, the **Pasang Aplikasi** (install) option works there on phones.
